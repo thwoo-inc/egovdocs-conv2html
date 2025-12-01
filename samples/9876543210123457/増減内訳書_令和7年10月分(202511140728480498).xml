@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><?xml-stylesheet type="text/xsl" href="yoshiki_01_zogen_002.xsl" ?>
+
+<ZougenUchiwakeSho>
+    <header>
+        <jigyoshoName>サンプル商事株式会社</jigyoshoName>
+        <jigyoshoNum>12345</jigyoshoNum>
+        <jigyoshoSeiriKigo>78-ｱｲｳ</jigyoshoSeiriKigo>
+        <jinInNum>2</jinInNum>
+        <nenkinJimusho2>　　　東京　　　　年金事務所</nenkinJimusho2>
+        <nouhuMokutekiMonth>10</nouhuMokutekiMonth>
+        <nouhuMokutekiYear>7</nouhuMokutekiYear>
+        <nouhuMokutekiYearGengou>令和</nouhuMokutekiYearGengou>
+        <oshirase>保険料増減内訳書の概要や見方については日本年金機構ホームページをご確認ください。&lt;br/&gt;【概要・見方】&lt;br/&gt;&lt;a href="https://www.nenkin.go.jp/denshibenri/online_jigyousho/denshidata/tsuchisho.html#cms02"&gt;https://www.nenkin.go.jp/denshibenri/online_jigyousho/denshidata/tsuchisho.html#cms02&lt;/a&gt;</oshirase>
+        <pageNum>1</pageNum>
+        <sakuseiNendo>7</sakuseiNendo>
+        <sakuseiNendoGengou>令和</sakuseiNendoGengou>
+    </header>
+    <kaikeiKensain></kaikeiKensain>
+    <kojinbetsuUchiwake>
+        <hyouji>   4</hyouji>
+        <hyoujyunHoushuuGetsuGakuNew>
+            <getsuGakuKenpo> 380</getsuGakuKenpo>
+            <getsuGakuKounen>380</getsuGakuKounen>
+            <hasseiYMD>R071001</hasseiYMD>
+        </hyoujyunHoushuuGetsuGakuNew>
+        <hyoujyunHoushuuGetsuGakuOld>
+            <getsuGakuKenpo>260</getsuGakuKenpo>
+            <getsuGakuKounen>260</getsuGakuKounen>
+        </hyoujyunHoushuuGetsuGakuOld>
+        <kenKouHokenRyou>
+            <hongetsuGaku>         14,340.0</hongetsuGaku>
+            <zengetsuIzenKingaku>                 </zengetsuIzenKingaku>
+        </kenKouHokenRyou>
+        <kouseiNenkinHokenRyou>
+            <hongetsuGaku>         21,960.00</hongetsuGaku>
+            <zengetsuIzenKingaku>                  </zengetsuIzenKingaku>
+        </kouseiNenkinHokenRyou>
+        <pageNum>1</pageNum>
+        <seiriNum>1</seiriNum>
+        <shimei>山田　太郎</shimei>
+        <shoriYMD>R071009</shoriYMD>
+        <todokeshoCode>221</todokeshoCode>
+    </kojinbetsuUchiwake>
+    <kojinbetsuUchiwake>
+        <hyouji>   4</hyouji>
+        <hyoujyunHoushuuGetsuGakuNew>
+            <getsuGakuKenpo> 150</getsuGakuKenpo>
+            <getsuGakuKounen>150</getsuGakuKounen>
+            <hasseiYMD>R071001</hasseiYMD>
+        </hyoujyunHoushuuGetsuGakuNew>
+        <hyoujyunHoushuuGetsuGakuOld>
+            <getsuGakuKenpo>110</getsuGakuKenpo>
+            <getsuGakuKounen>110</getsuGakuKounen>
+        </hyoujyunHoushuuGetsuGakuOld>
+        <kenKouHokenRyou>
+            <hongetsuGaku>          4,780.0</hongetsuGaku>
+            <zengetsuIzenKingaku>                 </zengetsuIzenKingaku>
+        </kenKouHokenRyou>
+        <kouseiNenkinHokenRyou>
+            <hongetsuGaku>          7,320.00</hongetsuGaku>
+            <zengetsuIzenKingaku>                  </zengetsuIzenKingaku>
+        </kouseiNenkinHokenRyou>
+        <pageNum>1</pageNum>
+        <seiriNum>4</seiriNum>
+        <shimei>佐藤　花子</shimei>
+        <shoriYMD>R071009</shoriYMD>
+        <todokeshoCode>221</todokeshoCode>
+    </kojinbetsuUchiwake>
+    <pageNum></pageNum>
+    <shuukei>
+        <kaigoHokenRyou>
+            <hongetsuZougenGakuHokenRyou>2,544.0</hongetsuZougenGakuHokenRyou>
+            <hongetsuZougenGakuShouyo>0.0</hongetsuZougenGakuShouyo>
+            <kihonHokenRyou>5,883.0</kihonHokenRyou>
+            <yokugetsuKihonHokenRyou>8,427.0</yokugetsuKihonHokenRyou>
+        </kaigoHokenRyou>
+        <kenkouHokenRyou>
+            <hongetsuJyoutouGakuMiJyutou>0.0</hongetsuJyoutouGakuMiJyutou>
+            <hongetsuJyoutouGakuTougetsuJyutou>0.0</hongetsuJyoutouGakuTougetsuJyutou>
+            <hongetsuZougenGakuHokenRyou>19,120.0</hongetsuZougenGakuHokenRyou>
+            <hongetsuZougenGakuShouyo>0.0</hongetsuZougenGakuShouyo>
+            <kiKokuchiGaku>0.0</kiKokuchiGaku>
+            <kihonHokenRyou>44,215.0</kihonHokenRyou>
+            <kokuchiGaku>45,678</kokuchiGaku>
+            <yokugetsuKihonHokenRyou>63,335.0</yokugetsuKihonHokenRyou>
+            <yokugetsuKurikoshiJyoutouGaku>0.0</yokugetsuKurikoshiJyoutouGaku>
+            <zengetsuMadeSeisanGakuHokenRyou>0.0</zengetsuMadeSeisanGakuHokenRyou>
+            <zengetsuMadeSeisanGakuShouyo>0.0</zengetsuMadeSeisanGakuShouyo>
+        </kenkouHokenRyou>
+        <kodomoKosodateKyoshutsuKin>
+            <hongetsuJyoutouGakuMiJyutou>0.00</hongetsuJyoutouGakuMiJyutou>
+            <hongetsuJyoutouGakuTougetsuJyutou>0.00</hongetsuJyoutouGakuTougetsuJyutou>
+            <hongetsuZougenGakuHokenRyou>576.00</hongetsuZougenGakuHokenRyou>
+            <hongetsuZougenGakuShouyo>0.00</hongetsuZougenGakuShouyo>
+            <kiKokuchiGaku>0.00</kiKokuchiGaku>
+            <kihonHokenRyou>1,332.00</kihonHokenRyou>
+            <kokuchiGaku>2,345</kokuchiGaku>
+            <yokugetsuKihonHokenRyou>1,908.00</yokugetsuKihonHokenRyou>
+            <yokugetsuKurikoshiJyoutouGaku>0.00</yokugetsuKurikoshiJyoutouGaku>
+            <zengetsuMadeSeisanGakuHokenRyou>0.00</zengetsuMadeSeisanGakuHokenRyou>
+            <zengetsuMadeSeisanGakuShouyo>0.00</zengetsuMadeSeisanGakuShouyo>
+        </kodomoKosodateKyoshutsuKin>
+        <kouseiNenkinHokenRyou>
+            <hongetsuJyoutouGakuMiJyutou>0.00</hongetsuJyoutouGakuMiJyutou>
+            <hongetsuJyoutouGakuTougetsuJyutou>0.00</hongetsuJyoutouGakuTougetsuJyutou>
+            <hongetsuZougenGakuHokenRyou>29,280.00</hongetsuZougenGakuHokenRyou>
+            <hongetsuZougenGakuShouyo>0.00</hongetsuZougenGakuShouyo>
+            <kiKokuchiGaku>0.00</kiKokuchiGaku>
+            <kihonHokenRyou>67,710.00</kihonHokenRyou>
+            <kokuchiGaku>67,890</kokuchiGaku>
+            <yokugetsuKihonHokenRyou>96,990.00</yokugetsuKihonHokenRyou>
+            <yokugetsuKurikoshiJyoutouGaku>0.00</yokugetsuKurikoshiJyoutouGaku>
+            <zengetsuMadeSeisanGakuHokenRyou>0.00</zengetsuMadeSeisanGakuHokenRyou>
+            <zengetsuMadeSeisanGakuShouyo>0.00</zengetsuMadeSeisanGakuShouyo>
+        </kouseiNenkinHokenRyou>
+    </shuukei>
+    <uragamiFlg>true</uragamiFlg>
+</ZougenUchiwakeSho>
